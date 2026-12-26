@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حجز - أمينة</title>
+<style>
+body{font-family:sans-serif;background:#fdf2f8;text-align:center;padding:20px}
+.card{background:white;padding:25px;border-radius:20px;max-width:400px;margin:auto;box-shadow:0 5px 20px #ddd}
+h1{color:#db2777}
+input,select{width:90%;padding:12px;margin:8px;border:1px solid #ddd;border-radius:10px}
+button{background:#db2777;color:white;border:none;padding:14px 30px;border-radius:20px;font-size:18px;width:95%}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🌸 حجز مع أمينة 🌸</h1>
+<p>احجزي موعدك بسهولة</p>
+<input type="text" id="name" placeholder="اسمك">
+<input type="date" id="date">
+<select id="service">
+<option>قص شعر</option>
+<option>صبغة</option>
+<option>استشوار</option>
+<option>مكياج</option>
+</select>
+<button onclick="book()">احجزي واتساب</button>
+</div>
+<script>
+function book(){
+let n=document.getElementById('name').value;
+let d=document.getElementById('date').value;
+let s=document.getElementById('service').value;
+window.open('https://wa.me/970599000000?text='+encodeURIComponent('مرحبا بدي احجز: '+n+' - '+s+' - '+d));
+}
+</script>
+</body>
+</html>
